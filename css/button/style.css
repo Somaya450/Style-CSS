@@ -1,0 +1,26 @@
+body {
+  background: black;
+  margin: 20% 40% 20% 30%;
+}
+main {
+  text-align: center;
+}
+.btn {
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  color: #fff;
+  background: rgba(116, 34, 199, 0.167);
+  border: 1px solid rgba(235, 9, 133, 0.525);
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0, 255, 255, 0.1),
+    inset 0 1px 5px rgba(240, 140, 130, 0.63);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  color: #000;
+  background: linear-gradient(135deg, #0ff, #09f);
+  box-shadow: 0 0 25px #0ff, 0 0 50px #09f;
+  transform: translateY(-3px);
+}

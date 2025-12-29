@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background-color: #000;
+  margin: 20% 0% 20% 30%;
+}
+
+h1 {
+  font-size: 10em;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-family: "noto sans", sans-serif;
+  background-image: url(sun.jpg);
+  background-size: cover;
+  background-clip: text;
+  color: transparent;
+  animation: animate 20s linear infinite;
+}
+
+@keyframes animate {
+  to {
+    background-position: -500px;
+  }
+}
